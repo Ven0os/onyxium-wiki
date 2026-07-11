@@ -664,6 +664,93 @@ tr.highlight td { color: var(--violet-light); }
 .craft-slot img { width: 28px; height: 28px; image-rendering: pixelated; }
 .craft-slot.stick { font-size: .6rem; color: #8b6914; }
 
+/* ── Smelting flow ── */
+.smelt-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.smelt-recipe {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem 1rem 1rem;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+.smelt-recipe:hover {
+  border-color: rgba(107, 63, 168, .35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+
+.smelt-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  flex-wrap: wrap;
+}
+
+.smelt-step,
+.smelt-station {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .45rem;
+  min-width: 72px;
+  text-align: center;
+  font-size: .78rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.smelt-station {
+  color: var(--violet-light);
+}
+
+.smelt-icon {
+  margin: 0;
+  padding: 6px;
+}
+
+.smelt-icon img {
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+  display: block;
+}
+
+.smelt-station-icon {
+  border-color: rgba(107, 63, 168, .45);
+  background: rgba(107, 63, 168, .08);
+}
+
+.smelt-arrow {
+  color: var(--orange);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  opacity: .85;
+  padding: 0 .1rem;
+}
+
+.smelt-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--border);
+  font-size: .82rem;
+  color: var(--muted);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+}
+
+.smelt-meta-sep { opacity: .45; }
+
 /* ── Autosmelt ── */
 .autosmelt-effect {
   font-size: 1.02rem;

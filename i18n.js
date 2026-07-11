@@ -27,7 +27,7 @@ const I18N = {
     smelting: {
       title: "Fusion",
       intro: "L'onyx brut s'obtient en minant le minerai du Nether, puis se fond en <strong>lingot d'onyx</strong> au four ou au haut fourneau.",
-      input: "Entrée", output: "Sortie", station: "Station", time: "Temps", xp: "XP",
+      input: "Entrée", output: "Sortie", station: "Station", time: "Temps", xp: "XP", xpLabel: "0,7 XP",
       furnace: "Four", blast: "Haut fourneau",
       note: "Silk Touch sur le minerai donne le bloc de minerai. Fortune s'applique sur l'onyx brut. L'Autosmelt des outils onyx fond aussi l'onyx brut au minage."
     },
@@ -158,7 +158,7 @@ const I18N = {
     smelting: {
       title: "Smelting",
       intro: "Raw onyx drops from Nether ore and is smelted into an <strong>onyx ingot</strong> in a furnace or blast furnace.",
-      input: "Input", output: "Output", station: "Station", time: "Time", xp: "XP",
+      input: "Input", output: "Output", station: "Station", time: "Time", xp: "XP", xpLabel: "0.7 XP",
       furnace: "Furnace", blast: "Blast furnace",
       note: "Silk Touch on ore returns the ore block. Fortune applies to raw onyx. Onyx Autosmelt also smelts raw onyx when mining."
     },

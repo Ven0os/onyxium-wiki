@@ -81,25 +81,46 @@
       <section id="fusion" class="reveal-section">
         <h2 data-i18n="smelting.title">Fusion</h2>
         <p class="intro" data-i18n-html="smelting.intro"></p>
-        <table>
-          <thead><tr><th data-i18n="smelting.input">Entrée</th><th data-i18n="smelting.output">Sortie</th><th data-i18n="smelting.station">Station</th><th data-i18n="smelting.time">Temps</th><th data-i18n="smelting.xp">XP</th></tr></thead>
-          <tbody>
-            <tr>
-              <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
-              <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
-              <td class="td-icon"><img src="assets/item/furnace.png" class="pixel" alt=""><span data-i18n="smelting.furnace">Four</span></td>
-              <td>10 s</td>
-              <td>0,7</td>
-            </tr>
-            <tr>
-              <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
-              <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
-              <td class="td-icon"><img src="assets/item/blast_furnace.png" class="pixel" alt=""><span data-i18n="smelting.blast">Haut fourneau</span></td>
-              <td>5 s</td>
-              <td>0,7</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="smelt-row">
+          <div class="smelt-recipe reveal-child">
+            <div class="smelt-flow">
+              <div class="smelt-step">
+                <div class="icon-frame smelt-icon"><img src="assets/item/raw_onyx.png" alt=""></div>
+                <span data-i18n="resources.raw">Onyx brut</span>
+              </div>
+              <div class="smelt-arrow" aria-hidden="true">→</div>
+              <div class="smelt-station">
+                <div class="icon-frame smelt-icon smelt-station-icon"><img src="assets/item/furnace.png" alt=""></div>
+                <span data-i18n="smelting.furnace">Four</span>
+              </div>
+              <div class="smelt-arrow" aria-hidden="true">→</div>
+              <div class="smelt-step">
+                <div class="icon-frame smelt-icon"><img src="assets/item/onyx_ingot.png" alt=""></div>
+                <span data-i18n="resources.ingot">Lingot d'onyx</span>
+              </div>
+            </div>
+            <div class="smelt-meta"><span>10 s</span><span class="smelt-meta-sep">·</span><span data-i18n="smelting.xpLabel">0,7 XP</span></div>
+          </div>
+          <div class="smelt-recipe reveal-child">
+            <div class="smelt-flow">
+              <div class="smelt-step">
+                <div class="icon-frame smelt-icon"><img src="assets/item/raw_onyx.png" alt=""></div>
+                <span data-i18n="resources.raw">Onyx brut</span>
+              </div>
+              <div class="smelt-arrow" aria-hidden="true">→</div>
+              <div class="smelt-station">
+                <div class="icon-frame smelt-icon smelt-station-icon"><img src="assets/item/blast_furnace.png" alt=""></div>
+                <span data-i18n="smelting.blast">Haut fourneau</span>
+              </div>
+              <div class="smelt-arrow" aria-hidden="true">→</div>
+              <div class="smelt-step">
+                <div class="icon-frame smelt-icon"><img src="assets/item/onyx_ingot.png" alt=""></div>
+                <span data-i18n="resources.ingot">Lingot d'onyx</span>
+              </div>
+            </div>
+            <div class="smelt-meta"><span>5 s</span><span class="smelt-meta-sep">·</span><span data-i18n="smelting.xpLabel">0,7 XP</span></div>
+          </div>
+        </div>
         <p class="note" data-i18n="smelting.note">Silk Touch sur le minerai donne le bloc de minerai. Fortune s'applique sur l'onyx brut.</p>
       </section>
 
