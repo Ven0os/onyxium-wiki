@@ -51,7 +51,6 @@
       <a href="#tenebres" data-i18n="nav.darkness">Dégâts de ténèbres</a>
       <a href="#generation" data-i18n="nav.worldgen">Génération</a>
       <a href="#config" data-i18n="nav.config">Configuration</a>
-      <a href="#cout" data-i18n="nav.cost">Coût total</a>
     </nav>
 
     <main>
@@ -88,14 +87,14 @@
             <tr>
               <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
               <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
-              <td data-i18n="smelting.furnace">Four</td>
+              <td class="td-icon"><img src="assets/item/furnace.png" class="pixel" alt=""><span data-i18n="smelting.furnace">Four</span></td>
               <td>10 s</td>
               <td>0,7</td>
             </tr>
             <tr>
               <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
               <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
-              <td data-i18n="smelting.blast">Haut fourneau</td>
+              <td class="td-icon"><img src="assets/item/blast_furnace.png" class="pixel" alt=""><span data-i18n="smelting.blast">Haut fourneau</span></td>
               <td>5 s</td>
               <td>0,7</td>
             </tr>
@@ -135,12 +134,12 @@
         </div>
         <h4 data-i18n="crafts.armorCost">Coût armure</h4>
         <table>
-          <thead><tr><th data-i18n="crafts.piece">Pièce</th><th data-i18n="crafts.ingots">Lingots</th><th data-i18n="crafts.pattern">Pattern</th></tr></thead>
+          <thead><tr><th data-i18n="crafts.piece">Pièce</th><th data-i18n="crafts.ingots">Lingots</th></tr></thead>
           <tbody>
-            <tr><td class="td-icon"><img src="assets/item/onyx_helmet.png" class="pixel" alt=""><span data-i18n="crafts.helmetP">Casque</span></td><td>5</td><td><code>### / # #</code></td></tr>
-            <tr><td class="td-icon"><img src="assets/item/onyx_chestplate.png" class="pixel" alt=""><span data-i18n="crafts.chest">Plastron</span></td><td>8</td><td><code># # / ### / ###</code></td></tr>
-            <tr><td class="td-icon"><img src="assets/item/onyx_leggings.png" class="pixel" alt=""><span data-i18n="crafts.legs">Jambières</span></td><td>7</td><td><code>### / # # / # #</code></td></tr>
-            <tr><td class="td-icon"><img src="assets/item/onyx_boots.png" class="pixel" alt=""><span data-i18n="crafts.boots">Bottes</span></td><td>4</td><td><code># # / # #</code></td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_helmet.png" class="pixel" alt=""><span data-i18n="crafts.helmetP">Casque</span></td><td>5</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_chestplate.png" class="pixel" alt=""><span data-i18n="crafts.chest">Plastron</span></td><td>8</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_leggings.png" class="pixel" alt=""><span data-i18n="crafts.legs">Jambières</span></td><td>7</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_boots.png" class="pixel" alt=""><span data-i18n="crafts.boots">Bottes</span></td><td>4</td></tr>
           </tbody>
         </table>
       </section>
@@ -160,7 +159,7 @@
             <tr><td class="td-icon"><img src="assets/item/onyx_pickaxe_inactive.png" class="pixel" alt=""><span data-i18n="tools.pickaxe">Pioche</span></td><td>3</td><td>7</td><td>1,2</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
             <tr><td class="td-icon"><img src="assets/item/onyx_axe.png" class="pixel" alt=""><span data-i18n="tools.axe">Hache</span></td><td>3</td><td>11</td><td>1,0</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
             <tr><td class="td-icon"><img src="assets/item/onyx_shovel.png" class="pixel" alt=""><span data-i18n="tools.shovel">Pelle</span></td><td>1</td><td>7,5</td><td>1,0</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
-            <tr><td class="td-icon"><img src="assets/item/onyx_hoe.png" class="pixel" alt=""><span data-i18n="tools.hoe">Houe</span></td><td>2</td><td>3</td><td>1,0</td><td data-i18n="tools.hoeSpec">+10 vitesse</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_hoe.png" class="pixel" alt=""><span data-i18n="tools.hoe">Houe</span></td><td>2</td><td>3</td><td>1,0</td><td>—</td></tr>
           </tbody>
         </table>
         <p class="note" data-i18n="tools.repair">Réparation : lingot d'onyx.</p>
@@ -204,8 +203,9 @@
           <thead><tr><th data-i18n="synergy.tool">Outil</th><th data-i18n="synergy.bonus">Bonus</th><th data-i18n="synergy.detail">Détail</th></tr></thead>
           <tbody>
             <tr><td class="td-icon"><img src="assets/item/onyx_sword.png" class="pixel" alt=""><span data-i18n="tools.sword">Épée</span></td><td data-i18n-html="synergy.swordB">+2</td><td data-i18n-html="synergy.swordD">+4 total</td></tr>
-            <tr><td class="td-icon"><img src="assets/item/onyx_hoe.png" class="pixel" alt=""><span data-i18n="tools.hoe">Houe</span></td><td data-i18n-html="synergy.hoeD">+10</td><td>—</td></tr>
             <tr><td class="td-icon"><img src="assets/item/onyx_pickaxe_inactive.png" class="pixel" alt=""><span data-i18n="tools.pickaxe">Pioche</span></td><td data-i18n="synergy.autosmelt">Autosmelt</td><td data-i18n="synergy.pickD">Toggle</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_axe.png" class="pixel" alt=""><span data-i18n="tools.axe">Hache</span></td><td data-i18n="synergy.autosmelt">Autosmelt</td><td data-i18n="synergy.pickD">Toggle</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_shovel.png" class="pixel" alt=""><span data-i18n="tools.shovel">Pelle</span></td><td data-i18n="synergy.autosmelt">Autosmelt</td><td data-i18n="synergy.pickD">Toggle</td></tr>
           </tbody>
         </table>
         <div class="detail-box warn" data-i18n-html="synergy.max"></div>
@@ -269,10 +269,11 @@
         <div class="stat-grid">
           <div class="stat-card"><span class="label" data-i18n="claw.cooldown">Cooldown</span><span class="value">1 s</span></div>
           <div class="stat-card"><span class="label" data-i18n="claw.durability">Durabilité</span><span class="value">−1</span></div>
-          <div class="stat-card"><span class="label" data-i18n="claw.bypass">Bypass</span><span class="value">50 %</span></div>
+          <div class="stat-card highlight-stat"><span class="label" data-i18n="claw.bypass">Bypass armure</span><span class="value">50 %</span></div>
           <div class="stat-card"><span class="label" data-i18n="claw.cap">Plafond</span><span class="value">8,0</span></div>
         </div>
         <div class="formula"><code data-i18n="claw.formula">bonus = min(1,0 + PV_manquants × 0,35 ; 8,0) × jauge_d'attaque</code></div>
+        <div class="detail-box info" data-i18n-html="claw.effectNote"></div>
 
         <div class="damage-simulator">
           <label class="sim-label" for="hp-slider" data-i18n="claw.simLabel">Simulateur — PV de l'attaquant</label>
@@ -364,19 +365,6 @@
             <tr><td>armorPenetrationRatio</td><td>1.0</td><td>0–100</td><td data-i18n="config.arPen">Bypass</td></tr>
           </tbody>
         </table>
-      </section>
-
-      <section id="cout" class="reveal-section">
-        <h2 data-i18n="cost.title">Coût total</h2>
-        <table>
-          <thead><tr><th data-i18n="cost.category">Catégorie</th><th data-i18n="cost.detail">Détail</th><th data-i18n="cost.ingots">Lingots</th></tr></thead>
-          <tbody>
-            <tr><td data-i18n="cost.armor">Armure</td><td data-i18n="cost.armorD">24 pièces</td><td><strong>24</strong></td></tr>
-            <tr><td data-i18n="cost.tools">Outils</td><td data-i18n="cost.toolsD">5 outils</td><td><strong>11</strong></td></tr>
-            <tr class="highlight"><td data-i18n="cost.total">Total</td><td data-i18n="cost.sticks">+ bâtons</td><td><strong>35</strong></td></tr>
-          </tbody>
-        </table>
-        <div class="detail-box info" data-i18n-html="cost.practice"></div>
       </section>
 
     </main>

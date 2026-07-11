@@ -461,6 +461,16 @@ section h4 {
   font-size: 1.35rem;
   font-weight: 700;
   color: var(--orange);
+}
+
+.stat-card.highlight-stat {
+  border-color: rgba(107, 63, 168, .45);
+  background: linear-gradient(135deg, var(--surface-2), rgba(107, 63, 168, .12));
+}
+
+.stat-card.highlight-stat .value {
+  color: var(--violet);
+}
   font-variant-numeric: tabular-nums;
 }
 

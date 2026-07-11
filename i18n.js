@@ -9,7 +9,7 @@ const I18N = {
     nav: {
       intro: "Introduction", resources: "Ressources", smelting: "Fusion", crafts: "Crafts", tools: "Outils",
       armor: "Armure", synergy: "Synergie 4/4", autosmelt: "Autosmelt", darknessTouch: "Toucher des ténèbres",
-      claw: "Griffe d'ombre", darkness: "Dégâts de ténèbres", worldgen: "Génération", config: "Configuration", cost: "Coût total"
+      claw: "Griffe d'ombre", darkness: "Dégâts de ténèbres", worldgen: "Génération", config: "Configuration"
     },
     hero: { ingot: "Lingot d'onyx", sword: "Épée en onyx", helmet: "Casque en onyx", crystal: "Cristal d'ombre" },
     intro: {
@@ -18,9 +18,9 @@ const I18N = {
       dimension: "Dimension", nether: "Nether"
     },
     resources: {
-      title: "Ressources", ore: "Minerai d'onyx", oreDesc: "Drop : onyx brut · Fortune OK",
-      raw: "Onyx brut", rawDesc: "Fonte → lingot d'onyx",
-      ingot: "Lingot d'onyx", ingotDesc: "Craft & réparation", block: "Bloc d'onyx",
+      title: "Ressources", ore: "Minerai d'onyx", oreDesc: "Drop onyx brut",
+      raw: "Onyx brut", rawDesc: "Four → lingot d'onyx",
+      ingot: "Lingot d'onyx", ingotDesc: "Sortie de fonte", block: "Bloc d'onyx",
       blockDesc: "Stockage (9 lingots)", rune: "Rune d'onyx", runeDesc: "4 % sur Wither · débloque Toucher des ténèbres",
       crystal: "Cristal d'ombre", crystalDesc: "28 émeraudes + 2 diamants"
     },
@@ -42,7 +42,7 @@ const I18N = {
       durability: "Durabilité", enchant: "Enchantabilité", tool: "Outil", ingots: "Lingots",
       damage: "Dégâts", atkSpeed: "Vitesse attaque", special: "Spécial", sword: "Épée", pickaxe: "Pioche",
       axe: "Hache", shovel: "Pelle", hoe: "Houe", swordSpec: "+2 dégâts si set 4/4",
-      autosmeltToggle: "Autosmelt (toggle)", hoeSpec: "+10 vitesse minage si set 4/4",
+      autosmeltToggle: "Autosmelt (toggle)",
       repair: "Réparation : lingot d'onyx en table de craft ou enclume."
     },
     armor: {
@@ -61,9 +61,9 @@ const I18N = {
       intro: "Avec le <strong>set complet</strong>, chaque outil Onyx reçoit un bonus supplémentaire.",
       tool: "Outil", bonus: "Bonus", detail: "Détail",
       swordD: "Cumulable avec [2/2] armure → <strong>+4 total</strong> avec set + épée Onyx",
-      hoeD: "+10 vitesse de minage", pickD: "Toggle clic droit", swordB: "+2 dégâts d'attaque",
+      pickD: "Toggle clic droit", swordB: "+2 dégâts d'attaque",
       autosmelt: "Autosmelt",
-      max: "<strong>Maximum épée</strong> — Set 4/4 + épée Onyx : <strong>+4 dégâts d'attaque</strong> (+2 armure +2 synergie)."
+      max: "<strong>Maximum épée</strong> — Set 4/4 + épée Onyx : <strong>+4 dégâts d'attaque</strong> (+2 armure +2 synergie). Pioche, hache et pelle : <strong>Autosmelt</strong> activable."
     },
     autosmelt: {
       title: "Autosmelt", intro: "Pioche, hache et pelle Onyx.",
@@ -94,6 +94,7 @@ const I18N = {
       damageCalc: "Statistique de calcul de dégâts", cooldown: "Cooldown", durability: "Durabilité",
       bypass: "Bypass armure", cap: "Plafond",
       formula: "bonus = min(1,0 + PV_manquants × 0,35 ; 8,0) × jauge_d'attaque",
+      effectNote: "<strong>Effet</strong> — Chaque proc inflige des dégâts de ténèbres séparés du coup principal, avec <strong>50 % de bypass armure</strong>.",
       hp: "PV attaquant (max 20)", missing: "PV manquants",
       bonus: "Bonus (jauge pleine)", capNote: "8,0 (plafond)",
       death: "Messages de mort : <em>« …est mort à cause d'une Griffe d'ombre »</em>",
@@ -106,7 +107,7 @@ const I18N = {
       clawS: "Griffe d'ombre", clawM: "Dégâts <strong>bonus séparés</strong> du coup principal",
       touchS: "Toucher des ténèbres", touchM: "<strong>+0,5 / niveau</strong> par coup (max III)",
       armorS: "Armure 4/4", armorM: "<strong>Conversion</strong> d'une partie des dégâts physiques",
-      calc: "<strong>Bypass</strong> — 50 % de la réduction d'armure ignorée sur les dégâts de ténèbres.",
+      calc: "<strong>Bypass armure</strong> — Les dégâts de ténèbres ignorent <strong>50 %</strong> de la réduction d'armure. Chaque source applique son effet en plus du coup principal.",
       death: "Messages de mort (passif armure) : <em>« …a été consumé par les ténèbres »</em>"
     },
     worldgen: {
@@ -127,13 +128,6 @@ const I18N = {
       ssCd: "false = proc à chaque coup", ssDmg: "Multiplie bonus (+1 / +0,35/PV / plafond 8)",
       ssDur: "Multiplie perte durabilité par proc",
       arDark: "Multiplie conversion ténèbres (base 20%)", arPen: "Multiplie bypass armure (base 50%)"
-    },
-    cost: {
-      title: "Coût total équipement", category: "Catégorie", detail: "Détail", ingots: "Lingots",
-      armorD: "Casque 5 + plastron 8 + jambières 7 + bottes 4",
-      toolsD: "Épée 2 + pioche 3 + hache 3 + pelle 1 + houe 2",
-      armor: "Armure", tools: "Outils", total: "Total", sticks: "+ 5 bâtons pour outils",
-      practice: "<strong>En pratique</strong> — 35 lingots pour l'équipement complet (minerai → onyx brut → fonte). Cristal d'ombre via marchand ambulant ; rune d'onyx via Wither."
     }
   },
   en: {
@@ -146,7 +140,7 @@ const I18N = {
     nav: {
       intro: "Introduction", resources: "Resources", smelting: "Smelting", crafts: "Crafts", tools: "Tools",
       armor: "Armor", synergy: "4/4 Synergy", autosmelt: "Autosmelt", darknessTouch: "Darkness Touch",
-      claw: "Shadow Claw", darkness: "Darkness damage", worldgen: "World gen", config: "Configuration", cost: "Total cost"
+      claw: "Shadow Claw", darkness: "Darkness damage", worldgen: "World gen", config: "Configuration"
     },
     hero: { ingot: "Onyx ingot", sword: "Onyx sword", helmet: "Onyx helmet", crystal: "Shadow crystal" },
     intro: {
@@ -155,9 +149,9 @@ const I18N = {
       dimension: "Dimension", nether: "Nether"
     },
     resources: {
-      title: "Resources", ore: "Onyx ore", oreDesc: "Drops raw onyx · Fortune OK",
-      raw: "Raw onyx", rawDesc: "Smelt → onyx ingot",
-      ingot: "Onyx ingot", ingotDesc: "Craft & repair", block: "Onyx block",
+      title: "Resources", ore: "Onyx ore", oreDesc: "Drops raw onyx",
+      raw: "Raw onyx", rawDesc: "Furnace → onyx ingot",
+      ingot: "Onyx ingot", ingotDesc: "Smelting output", block: "Onyx block",
       blockDesc: "Storage (9 ingots)", rune: "Onyx rune", runeDesc: "4% from Wither · unlocks Darkness Touch",
       crystal: "Shadow crystal", crystalDesc: "28 emeralds + 2 diamonds"
     },
@@ -179,7 +173,7 @@ const I18N = {
       durability: "Durability", enchant: "Enchantability", tool: "Tool", ingots: "Ingots",
       damage: "Damage", atkSpeed: "Attack speed", special: "Special", sword: "Sword", pickaxe: "Pickaxe",
       axe: "Axe", shovel: "Shovel", hoe: "Hoe", swordSpec: "+2 damage with 4/4 set",
-      autosmeltToggle: "Autosmelt (toggle)", hoeSpec: "+10 mining speed with 4/4 set",
+      autosmeltToggle: "Autosmelt (toggle)",
       repair: "Repair with onyx ingot at crafting table or anvil."
     },
     armor: {
@@ -198,9 +192,9 @@ const I18N = {
       intro: "With the <strong>full set</strong>, each Onyx tool gets an extra bonus.",
       tool: "Tool", bonus: "Bonus", detail: "Detail",
       swordD: "Stacks with armor [2/2] → <strong>+4 total</strong> with set + Onyx sword",
-      hoeD: "+10 mining speed", pickD: "Right-click toggle", swordB: "+2 attack damage",
+      pickD: "Right-click toggle", swordB: "+2 attack damage",
       autosmelt: "Autosmelt",
-      max: "<strong>Max sword</strong> — 4/4 set + Onyx sword: <strong>+4 attack damage</strong> (+2 armor +2 synergy)."
+      max: "<strong>Max sword</strong> — 4/4 set + Onyx sword: <strong>+4 attack damage</strong> (+2 armor +2 synergy). Pickaxe, axe and shovel: toggleable <strong>Autosmelt</strong>."
     },
     autosmelt: {
       title: "Autosmelt", intro: "Onyx pickaxe, axe and shovel.",
@@ -231,6 +225,7 @@ const I18N = {
       damageCalc: "Damage calculation stats", cooldown: "Cooldown", durability: "Durability",
       bypass: "Armor bypass", cap: "Cap",
       formula: "bonus = min(1.0 + missing_HP × 0.35, 8.0) × attack_gauge",
+      effectNote: "<strong>Effect</strong> — Each proc deals separate darkness damage from the main hit, with <strong>50% armor bypass</strong>.",
       hp: "Attacker HP (max 20)", missing: "Missing HP",
       bonus: "Bonus (full gauge)", capNote: "8.0 (cap)",
       death: "Death message: <em>\"…died from Shadow Claw\"</em>",
@@ -243,7 +238,7 @@ const I18N = {
       clawS: "Shadow Claw", clawM: "<strong>Separate bonus damage</strong> from main hit",
       touchS: "Darkness Touch", touchM: "<strong>+0.5 / level</strong> per hit (max III)",
       armorS: "Armor 4/4", armorM: "<strong>Converts</strong> part of physical damage",
-      calc: "<strong>Bypass</strong> — 50% of armor reduction ignored on darkness damage.",
+      calc: "<strong>Armor bypass</strong> — Darkness damage ignores <strong>50%</strong> of armor reduction. Each source applies its effect on top of the main hit.",
       death: "Death message (armor passive): <em>\"…was consumed by darkness\"</em>"
     },
     worldgen: {
@@ -264,13 +259,6 @@ const I18N = {
       ssCd: "false = proc every hit", ssDmg: "Multiplies bonus (+1 / +0.35/HP / cap 8)",
       ssDur: "Multiplies durability cost per proc",
       arDark: "Multiplies darkness conversion (base 20%)", arPen: "Multiplies armor bypass (base 50%)"
-    },
-    cost: {
-      title: "Total equipment cost", category: "Category", detail: "Detail", ingots: "Ingots",
-      armorD: "Helmet 5 + chestplate 8 + leggings 7 + boots 4",
-      toolsD: "Sword 2 + pickaxe 3 + axe 3 + shovel 1 + hoe 2",
-      armor: "Armor", tools: "Tools", total: "Total", sticks: "+ 5 sticks for tools",
-      practice: "<strong>In practice</strong> — 35 ingots for full gear (ore → raw onyx → smelt). Shadow crystal from wandering trader; onyx rune from Wither."
     }
   }
 };
