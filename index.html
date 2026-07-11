@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onyxium — Wiki</title>
+  <meta name="description" content="Wiki du mod Onyxium pour Minecraft 1.20.1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+
+  <header class="hero">
+    <canvas id="hero-particles" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <div class="hero-top">
+        <p class="badge reveal" data-i18n="badge">Minecraft 1.20.1 · Forge 47+ · Onyxium v2.0.1</p>
+        <div class="lang-switch reveal">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-label="Français">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+      </div>
+      <h1 class="reveal">Onyxium</h1>
+      <p class="subtitle reveal" data-i18n-html="subtitle">Matériau endgame du Nether.</p>
+      <div class="hero-assets">
+        <div class="hero-asset reveal" style="--d:0"><div class="icon-frame"><img src="assets/item/onyx_ingot.png" alt=""></div><span data-i18n="hero.ingot">Lingot d'onyx</span></div>
+        <div class="hero-asset reveal" style="--d:1"><div class="icon-frame"><img src="assets/item/onyx_sword.png" alt=""></div><span data-i18n="hero.sword">Épée en onyx</span></div>
+        <div class="hero-asset reveal" style="--d:2"><div class="icon-frame"><img src="assets/item/onyx_helmet.png" alt=""></div><span data-i18n="hero.helmet">Casque en onyx</span></div>
+        <div class="hero-asset reveal" style="--d:3"><div class="icon-frame"><img src="assets/item/shadow_crystal.png" alt=""></div><span data-i18n="hero.crystal">Cristal d'ombre</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Navigation">
+      <div class="sidebar-indicator" aria-hidden="true"></div>
+      <a href="#intro" data-i18n="nav.intro">Introduction</a>
+      <a href="#ressources" data-i18n="nav.resources">Ressources</a>
+      <a href="#fusion" data-i18n="nav.smelting">Fusion</a>
+      <a href="#crafts" data-i18n="nav.crafts">Crafts</a>
+      <a href="#outils" data-i18n="nav.tools">Outils</a>
+      <a href="#armure" data-i18n="nav.armor">Armure</a>
+      <a href="#synergie" data-i18n="nav.synergy">Synergie 4/4</a>
+      <a href="#autosmelt" data-i18n="nav.autosmelt">Autosmelt</a>
+      <a href="#touch-tenebres" data-i18n="nav.darknessTouch">Toucher des ténèbres</a>
+      <a href="#griffe" data-i18n="nav.claw">Griffe d'ombre</a>
+      <a href="#tenebres" data-i18n="nav.darkness">Dégâts de ténèbres</a>
+      <a href="#generation" data-i18n="nav.worldgen">Génération</a>
+      <a href="#config" data-i18n="nav.config">Configuration</a>
+      <a href="#cout" data-i18n="nav.cost">Coût total</a>
+    </nav>
+
+    <main>
+
+      <section id="intro" class="reveal-section">
+        <h2 data-i18n="intro.title">Introduction</h2>
+        <p class="intro" data-i18n-html="intro.text"></p>
+        <div class="stat-grid stat-grid--compact">
+          <div class="stat-card" data-count="1">
+            <span class="label" data-i18n="intro.dimension">Dimension</span>
+            <span class="value" data-i18n="intro.nether">Nether</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="ressources" class="reveal-section">
+        <h2 data-i18n="resources.title">Ressources</h2>
+        <div class="item-grid">
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/block/nether_onyx_ore.png" alt=""></div><div class="name" data-i18n="resources.ore">Minerai d'onyx</div><div class="desc" data-i18n="resources.oreDesc">Drop : onyx brut</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/raw_onyx.png" alt=""></div><div class="name" data-i18n="resources.raw">Onyx brut</div><div class="desc" data-i18n="resources.rawDesc">Fonte → lingot</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="name" data-i18n="resources.ingot">Lingot d'onyx</div><div class="desc" data-i18n="resources.ingotDesc">Craft & réparation</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/block/onyx_block.png" alt=""></div><div class="name" data-i18n="resources.block">Bloc d'onyx</div><div class="desc" data-i18n="resources.blockDesc">Stockage</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_rune.png" alt=""></div><div class="name" data-i18n="resources.rune">Rune d'onyx</div><div class="desc" data-i18n="resources.runeDesc">4 % Wither · enchantement</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/shadow_crystal.png" alt=""></div><div class="name" data-i18n="resources.crystal">Cristal d'ombre</div><div class="desc" data-i18n="resources.crystalDesc">28 émeraudes + 2 diamants</div></div>
+        </div>
+      </section>
+
+      <section id="fusion" class="reveal-section">
+        <h2 data-i18n="smelting.title">Fusion</h2>
+        <p class="intro" data-i18n-html="smelting.intro"></p>
+        <table>
+          <thead><tr><th data-i18n="smelting.input">Entrée</th><th data-i18n="smelting.output">Sortie</th><th data-i18n="smelting.station">Station</th><th data-i18n="smelting.time">Temps</th><th data-i18n="smelting.xp">XP</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
+              <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
+              <td data-i18n="smelting.furnace">Four</td>
+              <td>10 s</td>
+              <td>0,7</td>
+            </tr>
+            <tr>
+              <td class="td-icon"><img src="assets/item/raw_onyx.png" class="pixel" alt=""><span data-i18n="resources.raw">Onyx brut</span></td>
+              <td class="td-icon"><img src="assets/item/onyx_ingot.png" class="pixel" alt=""><span data-i18n="resources.ingot">Lingot d'onyx</span></td>
+              <td data-i18n="smelting.blast">Haut fourneau</td>
+              <td>5 s</td>
+              <td>0,7</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="note" data-i18n="smelting.note">Silk Touch sur le minerai donne le bloc de minerai. Fortune s'applique sur l'onyx brut.</p>
+      </section>
+
+      <section id="crafts" class="reveal-section">
+        <h2 data-i18n="crafts.title">Recettes de craft</h2>
+        <p class="intro" data-i18n-html="crafts.intro"></p>
+        <div class="craft-row">
+          <div class="craft-card reveal-child">
+            <div class="craft-title"><img src="assets/item/onyx_sword.png" class="pixel" alt=""><span data-i18n="crafts.sword">Épée</span></div>
+            <div class="craft-grid">
+              <div class="craft-slot empty"></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot empty"></div>
+              <div class="craft-slot empty"></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot empty"></div>
+              <div class="craft-slot empty"></div><div class="craft-slot stick">🪵</div><div class="craft-slot empty"></div>
+            </div>
+          </div>
+          <div class="craft-card reveal-child">
+            <div class="craft-title"><img src="assets/item/onyx_pickaxe_inactive.png" class="pixel" alt=""><span data-i18n="crafts.pickaxe">Pioche</span></div>
+            <div class="craft-grid">
+              <div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div>
+              <div class="craft-slot empty"></div><div class="craft-slot stick">🪵</div><div class="craft-slot empty"></div>
+              <div class="craft-slot empty"></div><div class="craft-slot stick">🪵</div><div class="craft-slot empty"></div>
+            </div>
+          </div>
+          <div class="craft-card reveal-child">
+            <div class="craft-title"><img src="assets/item/onyx_helmet.png" class="pixel" alt=""><span data-i18n="crafts.helmet">Casque</span></div>
+            <div class="craft-grid">
+              <div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div>
+              <div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div><div class="craft-slot empty"></div><div class="craft-slot"><img src="assets/item/onyx_ingot.png" alt=""></div>
+              <div class="craft-slot empty"></div><div class="craft-slot empty"></div><div class="craft-slot empty"></div>
+            </div>
+          </div>
+        </div>
+        <h4 data-i18n="crafts.armorCost">Coût armure</h4>
+        <table>
+          <thead><tr><th data-i18n="crafts.piece">Pièce</th><th data-i18n="crafts.ingots">Lingots</th><th data-i18n="crafts.pattern">Pattern</th></tr></thead>
+          <tbody>
+            <tr><td class="td-icon"><img src="assets/item/onyx_helmet.png" class="pixel" alt=""><span data-i18n="crafts.helmetP">Casque</span></td><td>5</td><td><code>### / # #</code></td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_chestplate.png" class="pixel" alt=""><span data-i18n="crafts.chest">Plastron</span></td><td>8</td><td><code># # / ### / ###</code></td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_leggings.png" class="pixel" alt=""><span data-i18n="crafts.legs">Jambières</span></td><td>7</td><td><code>### / # # / # #</code></td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_boots.png" class="pixel" alt=""><span data-i18n="crafts.boots">Bottes</span></td><td>4</td><td><code># # / # #</code></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="outils" class="reveal-section">
+        <h2 data-i18n="tools.title">Outils Onyx</h2>
+        <div class="stat-grid">
+          <div class="stat-card" data-count="5"><span class="label" data-i18n="tools.mineLevel">Niveau minage</span><span class="value" data-count-to="5">5</span></div>
+          <div class="stat-card" data-count="11"><span class="label" data-i18n="tools.mineSpeed">Vitesse minage</span><span class="value" data-count-to="11" data-count-decimals="1">11,0</span></div>
+          <div class="stat-card" data-count="2571"><span class="label" data-i18n="tools.durability">Durabilité</span><span class="value" data-count-to="2571" data-count-sep=" ">2 571</span></div>
+          <div class="stat-card" data-count="17"><span class="label" data-i18n="tools.enchant">Enchantabilité</span><span class="value" data-count-to="17">17</span></div>
+        </div>
+        <table>
+          <thead><tr><th data-i18n="tools.tool">Outil</th><th data-i18n="tools.ingots">Lingots</th><th data-i18n="tools.damage">Dégâts</th><th data-i18n="tools.atkSpeed">Vitesse</th><th data-i18n="tools.special">Spécial</th></tr></thead>
+          <tbody>
+            <tr><td class="td-icon"><img src="assets/item/onyx_sword.png" class="pixel" alt=""><span data-i18n="tools.sword">Épée</span></td><td>2</td><td>9</td><td>1,6</td><td data-i18n="tools.swordSpec">+2 dégâts</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_pickaxe_inactive.png" class="pixel" alt=""><span data-i18n="tools.pickaxe">Pioche</span></td><td>3</td><td>7</td><td>1,2</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_axe.png" class="pixel" alt=""><span data-i18n="tools.axe">Hache</span></td><td>3</td><td>11</td><td>1,0</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_shovel.png" class="pixel" alt=""><span data-i18n="tools.shovel">Pelle</span></td><td>1</td><td>7,5</td><td>1,0</td><td data-i18n="tools.autosmeltToggle">Autosmelt</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_hoe.png" class="pixel" alt=""><span data-i18n="tools.hoe">Houe</span></td><td>2</td><td>3</td><td>1,0</td><td data-i18n="tools.hoeSpec">+10 vitesse</td></tr>
+          </tbody>
+        </table>
+        <p class="note" data-i18n="tools.repair">Réparation : lingot d'onyx.</p>
+      </section>
+
+      <section id="armure" class="reveal-section">
+        <h2 data-i18n="armor.title">Armure Onyx</h2>
+        <div class="item-grid">
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_helmet.png" alt=""></div><div class="name" data-i18n="armor.helmet">Casque</div><div class="desc" data-i18n="armor.helmetS">4 armure</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_chestplate.png" alt=""></div><div class="name" data-i18n="armor.chest">Plastron</div><div class="desc" data-i18n="armor.chestS">9 armure</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_leggings.png" alt=""></div><div class="name" data-i18n="armor.legs">Jambières</div><div class="desc" data-i18n="armor.legsS">7 armure</div></div>
+          <div class="item-card reveal-child"><div class="icon-frame"><img src="assets/item/onyx_boots.png" alt=""></div><div class="name" data-i18n="armor.boots">Bottes</div><div class="desc" data-i18n="armor.bootsS">4 armure</div></div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card" data-count="24"><span class="label" data-i18n="armor.total">Armure totale</span><span class="value" data-count-to="24">24</span></div>
+          <div class="stat-card" data-count="3.5"><span class="label" data-i18n="armor.toughness">Robustesse</span><span class="value" data-count-to="3.5" data-count-decimals="1">3,5</span></div>
+          <div class="stat-card"><span class="label" data-i18n="armor.knockback">Recul set</span><span class="value">+5</span></div>
+          <div class="stat-card" data-count="17"><span class="label" data-i18n="armor.enchant">Enchantabilité</span><span class="value" data-count-to="17">17</span></div>
+        </div>
+        <h3 data-i18n="armor.resonance">Résonance d'onyx</h3>
+        <p class="intro" data-i18n="armor.resonanceIntro">Passif progressif.</p>
+        <div class="tooltip-mock glow-card">
+          <div class="tt-name" data-i18n="armor.ttName">Plastron en onyx</div>
+          <div class="tt-violet" data-i18n="armor.ttResonance">Résonance d'onyx</div>
+          <div><span class="tt-orange" data-i18n="armor.tt2">[2/2] +2</span><span class="tt-gray" data-i18n="armor.tt2s"> dégâts</span></div>
+          <div><span class="tt-orange" data-i18n="armor.tt4">[4/4] 20%</span><span class="tt-gray" data-i18n="armor.tt4s"> ténèbres</span></div>
+        </div>
+        <table>
+          <thead><tr><th data-i18n="armor.tier">Palier</th><th data-i18n="armor.condition">Condition</th><th data-i18n="armor.effect">Effet</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="armor.permanent">Permanent</td><td data-i18n="armor.pieces14">1–4 pièces</td><td data-i18n="armor.perPiece">+0,25 armure</td></tr>
+            <tr><td><span class="tier">[2/2]</span></td><td data-i18n="armor.pieces2">2+ pièces</td><td data-i18n="armor.atk2">+2 dégâts</td></tr>
+            <tr><td><span class="tier">[4/4]</span></td><td data-i18n="armor.fullSet">Set complet</td><td data-i18n="armor.dark20">20% ténèbres</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="synergie" class="reveal-section">
+        <h2 data-i18n="synergy.title">Synergie 4/4</h2>
+        <p class="intro" data-i18n-html="synergy.intro"></p>
+        <table>
+          <thead><tr><th data-i18n="synergy.tool">Outil</th><th data-i18n="synergy.bonus">Bonus</th><th data-i18n="synergy.detail">Détail</th></tr></thead>
+          <tbody>
+            <tr><td class="td-icon"><img src="assets/item/onyx_sword.png" class="pixel" alt=""><span data-i18n="tools.sword">Épée</span></td><td data-i18n-html="synergy.swordB">+2</td><td data-i18n-html="synergy.swordD">+4 total</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_hoe.png" class="pixel" alt=""><span data-i18n="tools.hoe">Houe</span></td><td data-i18n-html="synergy.hoeD">+10</td><td>—</td></tr>
+            <tr><td class="td-icon"><img src="assets/item/onyx_pickaxe_inactive.png" class="pixel" alt=""><span data-i18n="tools.pickaxe">Pioche</span></td><td data-i18n="synergy.autosmelt">Autosmelt</td><td data-i18n="synergy.pickD">Toggle</td></tr>
+          </tbody>
+        </table>
+        <div class="detail-box warn" data-i18n-html="synergy.max"></div>
+      </section>
+
+      <section id="autosmelt" class="reveal-section">
+        <h2 data-i18n="autosmelt.title">Autosmelt</h2>
+        <p class="intro" data-i18n="autosmelt.intro">Pioche, hache, pelle.</p>
+        <div class="dual-preview" id="autosmelt-toggle" role="button" tabindex="0" aria-pressed="false">
+          <div class="dual-item" data-state="inactive">
+            <div class="icon-frame autosmelt-frame" style="margin:0 auto"><img src="assets/item/onyx_pickaxe_inactive.png" alt="" width="32" height="32"></div>
+            <div class="state" data-i18n="autosmelt.inactive">Inactif</div>
+          </div>
+          <div class="arrow pulse-arrow" aria-hidden="true">→</div>
+          <div class="dual-item" data-state="active">
+            <div class="icon-frame autosmelt-frame" style="margin:0 auto"><img src="assets/item/onyx_pickaxe_active.png" alt="" width="32" height="32"></div>
+            <div class="state active-state" data-i18n="autosmelt.active">Actif</div>
+          </div>
+        </div>
+        <p class="hint" data-i18n="autosmelt.hint">Cliquez pour basculer l'état</p>
+        <p class="autosmelt-effect" data-i18n="autosmelt.effect">Actif : les blocs minés sont cuits (ex. onyx brut → lingot).</p>
+      </section>
+
+      <section id="touch-tenebres" class="reveal-section">
+        <h2 data-i18n="darknessTouch.title">Toucher des ténèbres</h2>
+        <p class="intro" data-i18n-html="darknessTouch.intro"></p>
+        <div class="tooltip-mock glow-card">
+          <div class="tt-name" data-i18n="darknessTouch.ttName">Rune d'onyx</div>
+          <div class="tt-gray" data-i18n="darknessTouch.ttUse">Clic droit sur une table d'enchantement</div>
+          <div><span class="tt-violet" data-i18n="darknessTouch.ttLabel">Toucher des ténèbres</span><span class="tt-dim"> · </span><span class="tt-orange">+0,5</span><span class="tt-gray" data-i18n="darknessTouch.ttRange"> à </span><span class="tt-orange">+1,5</span><span class="tt-gray" data-i18n="darknessTouch.ttSuffix"> ténèbres / coup</span></div>
+          <div class="tt-gray" data-i18n="darknessTouch.ttDetail">Épées et haches uniquement</div>
+        </div>
+        <h3 data-i18n="darknessTouch.unlock">Déblocage</h3>
+        <ol class="step-list">
+          <li data-i18n-html="darknessTouch.step1"></li>
+          <li data-i18n-html="darknessTouch.step2"></li>
+          <li data-i18n-html="darknessTouch.step3"></li>
+        </ol>
+        <h3 data-i18n="darknessTouch.levels">Niveaux à la table</h3>
+        <table>
+          <thead><tr><th data-i18n="darknessTouch.tableLevel">Niveau table</th><th data-i18n="darknessTouch.enchant">Enchantement</th><th data-i18n="darknessTouch.bonus">Bonus / coup</th></tr></thead>
+          <tbody>
+            <tr><td>10 – 19</td><td data-i18n="darknessTouch.l1">Toucher des ténèbres I</td><td data-i18n="darknessTouch.bonus1">+0,5</td></tr>
+            <tr><td>20 – 29</td><td data-i18n="darknessTouch.l2">Toucher des ténèbres II</td><td data-i18n="darknessTouch.bonus2">+1,0</td></tr>
+            <tr><td>30</td><td data-i18n="darknessTouch.l3">Toucher des ténèbres III</td><td data-i18n="darknessTouch.bonus3">+1,5</td></tr>
+          </tbody>
+        </table>
+        <p class="note" data-i18n-html="darknessTouch.note"></p>
+      </section>
+
+      <section id="griffe" class="reveal-section">
+        <h2 data-i18n="claw.title">Griffe d'ombre</h2>
+        <p class="intro" data-i18n-html="claw.intro"></p>
+        <div class="tooltip-mock glow-card">
+          <div class="tt-name" data-i18n="claw.ttName">Cristal d'ombre</div>
+          <div class="tt-gray" data-i18n="claw.ttUse">Enclume · épée</div>
+          <div><span class="tt-violet" data-i18n="claw.ttLabel">Griffe d'ombre</span><span class="tt-dim"> · </span><span class="tt-orange">+1</span><span class="tt-gray" data-i18n="claw.ttRange"> à </span><span class="tt-orange">+8</span><span class="tt-gray" data-i18n="claw.ttSuffix"> ténèbres</span></div>
+          <div class="tt-gray" data-i18n="claw.ttDetail">PV bas = plus de dégâts</div>
+        </div>
+        <h3 data-i18n="claw.damageCalc">Statistique de calcul de dégâts</h3>
+        <div class="stat-grid">
+          <div class="stat-card"><span class="label" data-i18n="claw.cooldown">Cooldown</span><span class="value">1 s</span></div>
+          <div class="stat-card"><span class="label" data-i18n="claw.durability">Durabilité</span><span class="value">−1</span></div>
+          <div class="stat-card"><span class="label" data-i18n="claw.bypass">Bypass</span><span class="value">50 %</span></div>
+          <div class="stat-card"><span class="label" data-i18n="claw.cap">Plafond</span><span class="value">8,0</span></div>
+        </div>
+        <div class="formula"><code data-i18n="claw.formula">bonus = min(1,0 + PV_manquants × 0,35 ; 8,0) × jauge_d'attaque</code></div>
+
+        <div class="damage-simulator">
+          <label class="sim-label" for="hp-slider" data-i18n="claw.simLabel">Simulateur — PV de l'attaquant</label>
+          <div class="sim-row">
+            <input type="range" id="hp-slider" min="0" max="20" value="10" class="hp-slider">
+            <div class="sim-result">
+              <span class="sim-hp" id="sim-hp">10/20</span>
+              <span class="sim-bonus" id="sim-bonus">4,5</span>
+            </div>
+          </div>
+          <div class="sim-bar"><div class="sim-bar-fill" id="sim-bar-fill"></div></div>
+          <p class="hint" data-i18n="claw.simHint">Jauge d'attaque pleine · déplacez le curseur</p>
+        </div>
+
+        <table>
+          <thead><tr><th data-i18n="claw.hp">PV</th><th data-i18n="claw.missing">Manquants</th><th data-i18n="claw.bonus">Bonus</th></tr></thead>
+          <tbody id="claw-table-body">
+            <tr data-hp="20"><td>20/20</td><td>0</td><td>1,0</td></tr>
+            <tr data-hp="15"><td>15/20</td><td>5</td><td>2,75</td></tr>
+            <tr data-hp="10"><td>10/20</td><td>10</td><td>4,5</td></tr>
+            <tr data-hp="5"><td>5/20</td><td>15</td><td>6,25</td></tr>
+            <tr class="highlight" data-hp="0"><td>0/20</td><td>20</td><td data-i18n="claw.capNote">8,0</td></tr>
+          </tbody>
+        </table>
+        <p class="note" data-i18n-html="claw.death"></p>
+      </section>
+
+      <section id="tenebres" class="reveal-section">
+        <h2 data-i18n="darkness.title">Dégâts de ténèbres</h2>
+        <p class="intro" data-i18n-html="darkness.intro"></p>
+        <table>
+          <thead><tr><th data-i18n="darkness.source">Source</th><th data-i18n="darkness.mechanic">Mécanique</th><th data-i18n="darkness.bypass">Bypass</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="darkness.clawS">Griffe d'ombre</td><td data-i18n-html="darkness.clawM">Bonus</td><td>50 %</td></tr>
+            <tr><td data-i18n="darkness.touchS">Toucher des ténèbres</td><td data-i18n-html="darkness.touchM">Bonus fixe par niveau</td><td>50 %</td></tr>
+            <tr><td data-i18n="darkness.armorS">Armure 4/4</td><td data-i18n-html="darkness.armorM">Conversion</td><td>50 %</td></tr>
+          </tbody>
+        </table>
+        <div class="detail-box info" data-i18n-html="darkness.calc"></div>
+        <p class="note" data-i18n-html="darkness.death"></p>
+      </section>
+
+      <section id="generation" class="reveal-section">
+        <h2 data-i18n="worldgen.title">Génération</h2>
+        <p class="intro" data-i18n-html="worldgen.intro"></p>
+        <table>
+          <thead><tr><th data-i18n="worldgen.biome">Biome</th><th data-i18n="worldgen.attempts">Tentatives</th><th data-i18n="worldgen.rarity">Rareté</th><th data-i18n="worldgen.vein">Veine</th><th data-i18n="worldgen.richness">Richesse</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="worldgen.wastes">Wastes</td><td>5</td><td>—</td><td>4</td><td data-i18n="worldgen.mod">Modérée</td></tr>
+            <tr><td data-i18n="worldgen.forest">Forêts</td><td>4</td><td>1/5</td><td>4</td><td data-i18n="worldgen.rare">Rare</td></tr>
+            <tr><td data-i18n="worldgen.deltas">Deltas</td><td>5</td><td>—</td><td>4</td><td data-i18n="worldgen.high">Élevée</td></tr>
+            <tr><td data-i18n="worldgen.deltasM">Deltas M</td><td>4</td><td>1/5</td><td>5</td><td data-i18n="worldgen.bonus">Bonus</td></tr>
+            <tr class="highlight"><td data-i18n="worldgen.deltasR">Deltas R</td><td>3</td><td>1/28</td><td>6</td><td data-i18n="worldgen.veryRare">Très rare</td></tr>
+          </tbody>
+        </table>
+        <h3 data-i18n="worldgen.cmd">Commande</h3>
+        <div class="detail-box info copyable" data-copy="/onyxium locate_onyx">
+          <button type="button" class="copy-btn" aria-label="Copier"><span data-i18n="ui.copy">Copier</span></button>
+          <span data-i18n-html="worldgen.cmdText"></span>
+        </div>
+        <p class="note" data-i18n-html="worldgen.note"></p>
+      </section>
+
+      <section id="config" class="reveal-section">
+        <h2 data-i18n="config.title">Configuration</h2>
+        <p class="intro" data-i18n-html="config.intro"></p>
+        <h3>[worldgen]</h3>
+        <table>
+          <thead><tr><th data-i18n="config.option">Option</th><th data-i18n="config.default">Défaut</th><th data-i18n="config.range">Plage</th><th data-i18n="config.effect">Effet</th></tr></thead>
+          <tbody>
+            <tr><td>enabled</td><td>true</td><td>—</td><td data-i18n="config.wgEnable">Génération</td></tr>
+            <tr><td>spawnRatio</td><td>1.0</td><td>0–64</td><td data-i18n="config.wgRatio">Fréquence</td></tr>
+          </tbody>
+        </table>
+        <h3>[shadow_slash]</h3>
+        <table>
+          <thead><tr><th data-i18n="config.option">Option</th><th data-i18n="config.default">Défaut</th><th data-i18n="config.range">Plage</th><th data-i18n="config.effect">Effet</th></tr></thead>
+          <tbody>
+            <tr><td>cooldownEnabled</td><td>true</td><td>—</td><td data-i18n="config.ssCd">Cooldown</td></tr>
+            <tr><td>damageRatio</td><td>1.0</td><td>0–100</td><td data-i18n="config.ssDmg">Dégâts</td></tr>
+            <tr><td>durabilityCostRatio</td><td>1.0</td><td>0–100</td><td data-i18n="config.ssDur">Durabilité</td></tr>
+          </tbody>
+        </table>
+        <h3>[onyx_armor]</h3>
+        <table>
+          <thead><tr><th data-i18n="config.option">Option</th><th data-i18n="config.default">Défaut</th><th data-i18n="config.range">Plage</th><th data-i18n="config.effect">Effet</th></tr></thead>
+          <tbody>
+            <tr><td>darkConversionRatio</td><td>1.0</td><td>0–100</td><td data-i18n="config.arDark">Conversion</td></tr>
+            <tr><td>armorPenetrationRatio</td><td>1.0</td><td>0–100</td><td data-i18n="config.arPen">Bypass</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="cout" class="reveal-section">
+        <h2 data-i18n="cost.title">Coût total</h2>
+        <table>
+          <thead><tr><th data-i18n="cost.category">Catégorie</th><th data-i18n="cost.detail">Détail</th><th data-i18n="cost.ingots">Lingots</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="cost.armor">Armure</td><td data-i18n="cost.armorD">24 pièces</td><td><strong>24</strong></td></tr>
+            <tr><td data-i18n="cost.tools">Outils</td><td data-i18n="cost.toolsD">5 outils</td><td><strong>11</strong></td></tr>
+            <tr class="highlight"><td data-i18n="cost.total">Total</td><td data-i18n="cost.sticks">+ bâtons</td><td><strong>35</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="detail-box info" data-i18n-html="cost.practice"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer><p data-i18n="footer">Onyxium v2.0.1</p></footer>
+
+  <button type="button" class="back-top" id="back-top" aria-label="Retour en haut" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
