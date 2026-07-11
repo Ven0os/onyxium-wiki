@@ -52,8 +52,7 @@ const I18N = {
       knockback: "Recul set", enchant: "Enchantabilité", resonance: "Résonance d'onyx",
       resonanceIntro: "Passif progressif selon le nombre de pièces équipées.",
       ttName: "Plastron en onyx", ttResonance: "Résonance d'onyx", tt2: "[2/2] +2", tt2s: " dégâts",
-      tt4: "[4/4] 20%", tt4s: " ténèbres", tier: "Palier", condition: "Condition", effect: "Effet",
-      permanent: "Permanent", pieces14: "1–4 pièces", perPiece: "+0,25 armure par pièce",
+      tt4: "[4/4] 20%", tt4s: " ténèbres",       tier: "Palier", condition: "Condition", effect: "Effet",
       pieces2: "2+ pièces", atk2: "+2 dégâts d'attaque", fullSet: "Set complet (4/4)",
       dark20: "20% dégâts → ténèbres (ignore 50% armure)"
     },
@@ -190,8 +189,7 @@ const I18N = {
       knockback: "Set knockback", enchant: "Enchantability", resonance: "Onyx resonance",
       resonanceIntro: "Progressive passive based on equipped pieces.",
       ttName: "Onyx chestplate", ttResonance: "Onyx resonance", tt2: "[2/2] +2", tt2s: " damage",
-      tt4: "[4/4] 20%", tt4s: " darkness", tier: "Tier", condition: "Condition", effect: "Effect",
-      permanent: "Permanent", pieces14: "1–4 pieces", perPiece: "+0.25 armor per piece",
+      tt4: "[4/4] 20%", tt4s: " darkness",       tier: "Tier", condition: "Condition", effect: "Effect",
       pieces2: "2+ pieces", atk2: "+2 attack damage", fullSet: "Full set (4/4)",
       dark20: "20% damage → darkness (ignores 50% armor)"
     },
